@@ -12,5 +12,22 @@ We need to load the required Jar files
 
 ### MAPPER FUNCTION
 
-Mapper function converts the input Matrix to 
+Mapper class extends org.apache.hadoop.mapreduce.Mapper class. Mapper function converts the input Matrix into a intermediate format such that each list (i,j) has  values with M and N for all possible values of j.
+![](https://github.com/RajeshwariCh/BDP_ICP3/blob/master/map.PNG)
+
+### REDUCER FUNCTION
+
+Reducer class, extends org.apache.hadoop.mapreduce.Reducer class. Reducer function will combine the output from Mapper function. It sorts them with respect to M and N. It then sums up the multiplication results for both M and N.
+![](https://github.com/RajeshwariCh/BDP_ICP3/blob/master/reduce.PNG)
+
+### MAIN FUNCTION
+
+Here we are calling all the libraries and functions for the matrix multiplication.
+![](https://github.com/RajeshwariCh/BDP_ICP3/blob/master/multi.PNG)
+
+### REFERENCES
+https://lendap.wordpress.com/2015/02/16/matrix-multiplication-with-mapreduce/
+
+
+
 
