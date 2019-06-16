@@ -25,6 +25,11 @@ Reducer class, extends org.apache.hadoop.mapreduce.Reducer class. Reducer functi
 Here we are calling all the libraries and functions for the matrix multiplication.
 ![](https://github.com/RajeshwariCh/BDP_ICP3/blob/master/multi.PNG)
 
+### OUTPUT
+
+Below is the output.
+![](https://github.com/RajeshwariCh/BDP_ICP3/blob/master/output.PNG)
+
 ### REFERENCES
 https://lendap.wordpress.com/2015/02/16/matrix-multiplication-with-mapreduce/
 
